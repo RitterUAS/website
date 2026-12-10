@@ -35,9 +35,10 @@
   .splash__wordmark { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 0.06em; }
   .splash__wordmark span { color: #FF8A3D; }
   .splash__main { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding: 48px 0; }
-  .splash__text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+  .splash__text { flex: 1.25 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
   .splash__eyebrow { margin: 0; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.16em; color: #B4C0D4; }
-  h1 { margin: 0; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 52px; line-height: 56px; }
+  h1 { margin: 0; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: clamp(26px, 7.6vw, 50px); line-height: 1.12; }
+  h1 span { display: block; white-space: nowrap; }
   .splash__lead { margin: 0; font-size: 18px; line-height: 28px; color: #B4C0D4; }
   .splash__note { margin: 0; font-size: 18px; line-height: 28px; color: #FFFFFF; }
   .splash__btn { display: inline-block; padding: 14px 28px; background: #FF8A3D; color: #11181C; font-weight: 600; border-radius: 8px; text-decoration: none; }
@@ -45,9 +46,9 @@
   .splash__btn:focus-visible, .splash a:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
   .splash__email { margin: 0; color: #B4C0D4; }
   .splash__email a { color: #FFFFFF; }
-  .splash__art { flex: 1 1 420px; min-width: 0; width: 100%; height: auto; }
+  .splash__art { flex: 1 1 360px; min-width: 0; width: 100%; height: auto; }
   .splash__foot { margin: 0; padding-top: 24px; border-top: 1px solid #2A3B5C; font-size: 14px; line-height: 20px; color: #B4C0D4; }
-  @media (max-width: 600px) { h1 { font-size: 38px; line-height: 44px; } .splash__main { padding: 32px 0; gap: 32px; } }
+  @media (max-width: 600px) { .splash__main { padding: 32px 0; gap: 32px; } }
 </style>
 </head>
 <body>
@@ -56,7 +57,7 @@
   <div class="splash__main">
     <div class="splash__text">
       <p class="splash__eyebrow">DRONE VIDEO AND PHOTO · LAKE OSWEGO, OREGON</p>
-      <h1>Over the site, through the building, under the canopy.</h1>
+      <h1><span>Over the site,</span> <span>through the building,</span> <span>under the canopy.</span></h1>
       <p class="splash__lead">Ritter UAS is a drone service based in Lake Oswego, Oregon. We fly camera drones and FPV drones for clients across the Pacific Northwest.</p>
       <p class="splash__note">Our full site is on its way. We're flying now, so if you have a project, get in touch.</p>
       <a class="splash__btn" href="mailto:info@ritteruas.com?subject=Flight%20request">Email us about a flight</a>
