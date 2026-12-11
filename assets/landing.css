@@ -55,3 +55,12 @@ h3 { font-size: 20px; line-height: 28px; }
 .top .logo .wordmark { font-size: 22px; }
 .ticks strong { color: #11181C; font-weight: 600; }
 .cta .note { margin: 0; }
+.band__head--center { margin-left: auto; margin-right: auto; text-align: center; align-items: center; }
+.cards--4 { grid-template-columns: repeat(4, 1fr); }
+.cards--4 .card { border-top: 4px solid #D4500C; }
+.cards--4 .card h3 { color: #11181C; }
+@media (max-width: 960px) { .cards--4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .cards--4 { grid-template-columns: 1fr; } }
+.cta { margin: 0 auto; align-items: center; text-align: center; }
+.hero__art { max-width: 480px; }
+.cta p { max-width: 560px; }
