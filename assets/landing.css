@@ -44,3 +44,12 @@ h3 { font-size: 20px; line-height: 28px; }
 .foot { padding: 24px 0 32px; border-top: 1px solid #2A3B5C; font-size: 14px; line-height: 20px; color: #B4C0D4; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
 .foot a { color: #FFFFFF; }
 @media (max-width: 600px) { .hero { padding: 40px 0; gap: 32px; } .band { padding: 48px 0; } }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px 48px; align-items: start; }
+.split .band__head { margin-bottom: 0; }
+.ticks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.ticks li { position: relative; padding-left: 32px; font-size: 18px; line-height: 28px; color: #11181C; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #D4500C; }
+.note { margin: 24px 0 0; font-size: 14px; line-height: 20px; color: #B4C0D4; }
+.steps h3 { margin: 4px 0 0; }
+.brandline { font-size: clamp(26px, 5vw, 40px); line-height: 1.15; }
+.top .logo .wordmark { font-size: 22px; }
