@@ -67,3 +67,8 @@ h3 { font-size: 20px; line-height: 28px; }
 .faq__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 48px; }
 .faq__item h3 { margin: 0 0 8px; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 26px; font-weight: 600; }
 .faq__item p { margin: 0; color: #B4C0D4; }
+/* What you get cards */
+.cards--4 .card { background: #FFFFFF; border: 1px solid #E1E6EE; border-top: 1px solid #E1E6EE; border-radius: 14px; box-shadow: 0 8px 24px rgba(11, 26, 51, 0.08); padding: 28px 24px; position: relative; overflow: hidden; }
+.cards--4 .card::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: #D4500C; }
+.card__icon { width: 52px; height: 52px; border-radius: 50%; background: #0B1A33; color: #FF8A3D; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 4px; }
+.cards--4 .card h3 { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 20px; line-height: 26px; }
