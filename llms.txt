@@ -6,3 +6,4 @@
 
 - [Home](https://www.ritteruas.com/): overview, services and common questions, led by regular progress flights on large projects
 - [Forestry](https://www.ritteruas.com/forestry/): under-canopy and overhead video of a forest stand from one visit
+- [Capabilities](https://www.ritteruas.com/capabilities/): what we fly and what each drone is for, with a printable PDF capability statement
