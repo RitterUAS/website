@@ -3,11 +3,11 @@ html, body { margin: 0; }
 body { background: #0B1A33; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 24px; }
 a:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-.top { padding: 32px 0 0; }
+.top { padding-top: 32px; }
 .logo { display: inline-flex; align-items: center; gap: 12px; color: #FFFFFF; text-decoration: none; }
 .wordmark { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 0.06em; }
 .wordmark span { color: #FF8A3D; }
-.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding: 64px 0; }
+.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 64px; padding-bottom: 64px; }
 .hero__text { flex: 1.2 1 460px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
 .eyebrow { margin: 0; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.16em; color: #B4C0D4; text-transform: uppercase; }
 h1, h2, h3 { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; margin: 0; }
@@ -41,9 +41,9 @@ h3 { font-size: 20px; line-height: 28px; }
 .brandline span { display: block; white-space: nowrap; }
 .cta { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; max-width: 720px; }
 .cta p { margin: 0; font-size: 18px; line-height: 28px; color: #B4C0D4; }
-.foot { padding: 24px 0 32px; border-top: 1px solid #2A3B5C; font-size: 14px; line-height: 20px; color: #B4C0D4; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+.foot { padding-top: 24px; padding-bottom: 32px; border-top: 1px solid #2A3B5C; font-size: 14px; line-height: 20px; color: #B4C0D4; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
 .foot a { color: #FFFFFF; }
-@media (max-width: 600px) { .hero { padding: 40px 0; gap: 32px; } .band { padding: 48px 0; } }
+@media (max-width: 600px) { .hero { padding-top: 40px; padding-bottom: 40px; gap: 32px; } .band { padding: 48px 0; } }
 .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px 48px; align-items: start; }
 .split .band__head { margin-bottom: 0; }
 .ticks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
@@ -53,3 +53,5 @@ h3 { font-size: 20px; line-height: 28px; }
 .steps h3 { margin: 4px 0 0; }
 .brandline { font-size: clamp(26px, 5vw, 40px); line-height: 1.15; }
 .top .logo .wordmark { font-size: 22px; }
+.ticks strong { color: #11181C; font-weight: 600; }
+.cta .note { margin: 0; }
